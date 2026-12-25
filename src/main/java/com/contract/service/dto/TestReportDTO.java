@@ -32,13 +32,13 @@ public class TestReportDTO implements Serializable {
 
     private String objectives;
 
-    @Lob
+    
     private String results;
 
-    @Lob
+    
     private String conclusions;
 
-    @Lob
+    
     private String recommendations;
 
     private String status;

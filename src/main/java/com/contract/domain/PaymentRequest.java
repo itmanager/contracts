@@ -53,7 +53,7 @@ public class PaymentRequest implements Serializable {
     @Column(name = "paid_date")
     private BigDecimal paidDate;
 
-    @Lob
+    
     @Column(name = "notes")
     private String notes;
 

@@ -49,7 +49,7 @@ public class ContractPhaseDTO implements Serializable {
     @Max(value = 100)
     private Integer weight;
 
-    @Lob
+    
     private String notes;
 
     private Integer priority;

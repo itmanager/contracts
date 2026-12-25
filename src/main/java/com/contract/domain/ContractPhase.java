@@ -72,7 +72,7 @@ public class ContractPhase implements Serializable {
     @Column(name = "weight")
     private Integer weight;
 
-    @Lob
+    
     @Column(name = "notes")
     private String notes;
 

@@ -37,7 +37,7 @@ public class PaymentRequestDTO implements Serializable {
 
     private BigDecimal paidDate;
 
-    @Lob
+    
     private String notes;
 
     private String paymentMethod;

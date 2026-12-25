@@ -46,7 +46,7 @@ public class ContractDTO implements Serializable {
     @NotNull
     private ContractStatus status;
 
-    @Lob
+
     private String notes;
 
     private String physicalAddress;

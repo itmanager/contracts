@@ -48,15 +48,15 @@ public class TestReport implements Serializable {
     @Column(name = "objectives")
     private String objectives;
 
-    @Lob
+    
     @Column(name = "results", nullable = false)
     private String results;
 
-    @Lob
+    
     @Column(name = "conclusions")
     private String conclusions;
 
-    @Lob
+    
     @Column(name = "recommendations")
     private String recommendations;
 

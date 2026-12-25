@@ -20,7 +20,7 @@ public class SupervisorCommentDTO implements Serializable {
     @NotNull
     private ZonedDateTime commentDate;
 
-    @Lob
+    
     private String commentText;
 
     private String priority;
@@ -29,7 +29,7 @@ public class SupervisorCommentDTO implements Serializable {
 
     private String relatedTo;
 
-    @Lob
+    
     private String responseText;
 
     private ZonedDateTime responseDate;

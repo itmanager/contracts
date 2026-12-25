@@ -35,7 +35,7 @@ public class RevisionHistory implements Serializable {
     @Column(name = "revised_by", nullable = false)
     private String revisedBy;
 
-    @Lob
+    
     @Column(name = "revision_description", nullable = false)
     private String revisionDescription;
 

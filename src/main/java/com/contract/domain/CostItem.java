@@ -48,7 +48,7 @@ public class CostItem implements Serializable {
     @Column(name = "cost_date", nullable = false)
     private BigDecimal costDate;
 
-    @Lob
+    
     @Column(name = "notes")
     private String notes;
 

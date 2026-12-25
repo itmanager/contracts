@@ -21,7 +21,7 @@ public class QualityImprovementDTO implements Serializable {
     @NotNull
     private String title;
 
-    @Lob
+    
     private String description;
 
     private String assignedTo;

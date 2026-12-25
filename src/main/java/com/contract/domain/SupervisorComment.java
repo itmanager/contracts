@@ -31,7 +31,7 @@ public class SupervisorComment implements Serializable {
     @Column(name = "comment_date", nullable = false)
     private ZonedDateTime commentDate;
 
-    @Lob
+    
     @Column(name = "comment_text", nullable = false)
     private String commentText;
 
@@ -44,7 +44,7 @@ public class SupervisorComment implements Serializable {
     @Column(name = "related_to")
     private String relatedTo;
 
-    @Lob
+    
     @Column(name = "response_text")
     private String responseText;
 

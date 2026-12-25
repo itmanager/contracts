@@ -23,7 +23,7 @@ public class RevisionHistoryDTO implements Serializable {
     @NotNull
     private String revisedBy;
 
-    @Lob
+    
     private String revisionDescription;
 
     private String revisionType;

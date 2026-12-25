@@ -32,7 +32,7 @@ public class QualityImprovement implements Serializable {
     @Column(name = "title", nullable = false)
     private String title;
 
-    @Lob
+    
     @Column(name = "description", nullable = false)
     private String description;
 

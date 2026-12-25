@@ -34,7 +34,7 @@ public class CostItemDTO implements Serializable {
     @NotNull
     private BigDecimal costDate;
 
-    @Lob
+    
     private String notes;
 
     private Boolean approved;

@@ -60,7 +60,7 @@ public class Contract implements Serializable {
     @Column(name = "status", nullable = false)
     private ContractStatus status;
 
-    @Lob
+
     @Column(name = "notes")
     private String notes;
 
