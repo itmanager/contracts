@@ -1,4 +1,6 @@
-package com.contract.web.rest.errors;/*
+/*
+package com.contract.web.rest.errors;*/
+/*
 package com.contract.web.rest.errors;
 
 import com.contract.web.utils.HeaderUtil;
@@ -25,11 +27,15 @@ import javax.servlet.http.HttpServletRequest;
 import java.util.List;
 import java.util.stream.Collectors;
 
+*//*
+
 */
 /**
  * Controller advice to translate the server side exceptions to client-friendly json structures.
  * The error response follows RFC7807 - Problem Details for HTTP APIs (https://tools.ietf.org/html/rfc7807).
  *//*
+*/
+/*
 
 @ControllerAdvice
 public class ExceptionTranslator implements ProblemHandling, SecurityAdviceTrait {
@@ -42,16 +48,20 @@ public class ExceptionTranslator implements ProblemHandling, SecurityAdviceTrait
     @Value("${spring.application.name}")
     private String applicationName;
 
-    */
+    *//*
+
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ControllerAdvice;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 
+*/
 /**
      * Post-process the Problem payload to add the message key for the front-end if needed.
      *//*
+*/
+/*
 
     @Override
     public ResponseEntity<Problem> process(@Nullable ResponseEntity<Problem> entity, NativeWebRequest request) {
@@ -128,11 +138,12 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
         return create(ex, problem, request);
     }
 }
-*/
+*//*
+
 @ControllerAdvice
 public class GlobalExceptionHandler {
     @ExceptionHandler(Exception.class)
     public ResponseEntity<String> handleException(Exception ex) {
         return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body("Error occurred");
     }
-}
+}*/
